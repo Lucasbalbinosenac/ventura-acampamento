@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <link rel="stylesheet" href="https://use.typekit.net/tci8drg.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ventura - Agendamento</title>
+  <link rel="stylesheet" href="acampamento.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">
+        <a href="../index.html">
+          <img src="./img/logo ventura.png" alt="ventura" class="logo-img">
+        </a>
+      </div>
+      <div class="dois-btns">
+        <button class="btn-trilha" onclick="window.location.href='../tela-trilha/index.html'">Trilha</button>
+        <button class="btn-login" onclick="window.location.href='../login/index.html'">Login</button>
+      </div>
+    </nav>
+
+    <div class="pesquisa-caixa">
+      <div class="pesquisa-caixa2">
+        <img src="./img/lupa.png" alt="lupa" class="lupa-icon">
+        <input type="text" placeholder="">
+        <span class="divisor"></span>
+        <select class="select-class">
+          <option value="" disabled selected hidden>UF</option>
+          <option>SP</option>
+          <option>RJ</option>
+          <option>MG</option>
+        </select>
+      </div>
+      <p class="explore-texto"> EXPLORE ACAMPAMENTOS PRÓXIMOS</p>
+    </div>
+  </header>
+
+  <!-- CALENDARIO -->
+
+  <main class="content-telatotal">
+    <section class="info-section">
+      <div class="calendario-coluna">
+        <h2 class="section-titulo">CALENDÁRIO MENSAL DE ACAMPAMENTOS</h2>
+        <div class="calendario-header">
+          <strong class="mes">FEVEREIRO</strong>
+        </div>
+        <div class="calendar-grid">
+          <span class="semana">Seg</span>
+          <span class="semana">Ter</span>
+          <span class="semana">Qua</span>
+          <span class="semana">Qui</span>
+          <span class="semana">Sex</span>
+          <span class="semana">Sab</span>
+          <span class="semana">Dom</span>
+
+          <div class="dia-verde" id="dia-um">1</div>
+          <div class="dia">2</div>
+          <div class="dia">3</div>
+          <div class="dia">4</div>
+          <div class="dia">5</div>
+          <div class="dia-verde" id="dia-seis">6</div>
+          <div class="dia-azul">7</div>
+          <div class="dia">8</div>
+          <div class="dia">9</div>
+          <div class="dia">10</div>
+          <div class="dia">11</div>
+          <div class="dia">12</div>
+          <div class="dia-azul">13</div>
+          <div class="dia-azul">14</div>
+          <div class="dia">15</div>
+          <div class="dia">16</div>
+          <div class="dia">17</div>
+          <div class="dia">18</div>
+          <div class="dia">19</div>
+          <div class="dia-azul">20</div>
+          <div class="dia-azul">21</div>
+          <div class="dia">22</div>
+          <div class="dia">23</div>
+          <div class="dia">24</div>
+          <div class="dia">25</div>
+          <div class="dia">26</div>
+          <div class="dia-azul">27</div>
+          <div class="dia-azul">28</div>
+          <div class="dia">29</div>
+          <div class="dia">30</div>
+        </div>
+
+      </div>
+
+      <div id="coluna-anuncio" class="coluna-anuncio">
+        <img src="./img/anuncio-acampamento.png" alt="anuncio" class="anuncio-fundo-verde">
+      </div>
+
+      <!-- CARD INTERATIVO  -->
+
+      <div class="card-coluna" id="coluna-card">
+        <div class="trilha-card">
+          <div class="trilha-header">
+            <h3 class="trilha-titulo">SERRA DO MANECAO</h3>
+            <img src="./img/setas.png" alt="setas" class="seta-card">
+          </div>
+          <!------------ IMAGENS -------------->
+          <div class="img-galeria">
+            <div class="principal-img-placeholder">
+              <img src="./img/serra01.jpeg" alt="trilha1">
+            </div>
+            <div class="lateral-imagens">
+              <div class="lateral-img">
+                <img src="./img/serra02.jpeg" alt="trilha2">
+              </div>
+              <div class="lateral-img">
+                <img src="./img/serra03.png" alt="trilha3">
+              </div>
+            </div>
+          </div>
+          <!------------------------------------>
+          <div class="trilha-info">
+            <p><strong>★ 5,0</strong> (200 avaliações) |
+              <span class="difficulty">🟢 Facil acesso </span> 
+            </p>
+            <p class="description">O Camping Serra do Manecão, localizado em Miracatu-SP (a ~2h de SP), é um refúgio de montanha conhecido pela vista acima das nuvens, rampa de parapente e estrutura rústica. Oferece chalés/cabanas, área de camping...</p>
+            <button class="btn-acao-verde" onclick="window.location.href='../agendamento/index.html'">Agendar agora</button>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD INTERATIVO DIA 1 -->
+
+      <div class="card-coluna" id="coluna-card2">
+        <div class="trilha-card">
+          <div class="trilha-header">
+            <h3 class="trilha-titulo">PRAINHA BRANCA</h3>
+            <img src="./img/setas.png" alt="setas" class="seta-card">
+          </div>
+
+          <!------------ IMAGENS -------------->
+          <div class="img-galeria">
+            <div class="principal-img-placeholder">
+              <img src="./img/imagem1.png" alt="cachoeira1">
+            </div>
+            <div class="lateral-imagens">
+              <div class="lateral-img">
+                <img src="./img/imagem2.png" alt="cachoeira2">
+              </div>
+              <div class="lateral-img">
+                <img src="./img/imagem3.png" alt="cachoeira3">
+              </div>
+            </div>
+          </div>
+          <!----------------------------------->
+
+          <div class="trilha-info">
+            <p><strong>★ 4,9</strong> (150 avaliações) |
+              <span class="difficulty">🟢 Facil acesso </span> 
+            </p>
+
+            <p class="description">
+              A Prainha Branca, no Guarujá, oferece uma estadia rústica e paradisíaca, ideal para quem busca natureza e tranquilidade. Acessível apenas por trilha (aprox. 30 min) ou barco, a vila conta com campings...
+            </p>
+
+            <button class="btn-acao-verde">Agendar agora</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="favoritos-section">
+      <h2 class="section-titulo2">FAVORITAS</h2>
+      <div class="favoritos-grid">
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/camping morro.jpg" alt="camping-morro" class="imagens-circulos">
+          </div>
+          <p>Camping Morro
+            das Pedras</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/camping-coruja.jpg" alt="camping-coruja" class="imagens-circulos">
+          </div>
+          <p>Camping Canto da Coruja</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/camping-forte.jpg" alt="camping-praia-forte" class="imagens-circulos">
+          </div>
+          <p>Camping Praia
+            do Forte </p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/camping-olivenca.jpg" alt="olivenca-camping" class="imagens-circulos">
+          </div>
+          <p>Olivença Camping</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/fazenda.jpg" alt="fazenda-alegria-camping-aventura" class="imagens-circulos">
+          </div>
+          <p>Fazenda Alegria Camping & Aventura</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/dudu.jpg" alt="trilha-rioboi" class="imagens-circulos">
+          </div>
+          <p>Camping do Dudu</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--------------- RODAPÉ --------------->
+
+  <footer class="main-rodape">
+    <div class="rodape-content">
+      <div class="rodape-logo">
+        <img src="./img/ventura.branco.png" alt="ventura-logo" class="logo-branco">
+      </div>
+      <div class="rodape-links">
+        <h4>Início</h4>
+        <p>Home</p>
+      </div>
+      <div class="rodape-links">
+        <h4>Sobre-nós</h4>
+        <p>Informações da empresa</p>
+      </div>
+      <div class="rodape-links">
+        <h4>Suporte</h4>
+        <p>FAQ</p>
+      </div>
+      <div class="rodape-contato">
+        <div class="social-icones">
+          <img src="./img/email-icone.png" alt="email-icone">
+          <img src="./img/instagram-icone.png" alt="instagram-icone">
+          <img src="./img/facebook-icone.png" alt="facebook-icone">
+        </div>
+        <button class="btn-rodape-contato">Contato</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="barra-inferior">
+    <p>© 2025 Ventura. Todos os direitos reservados</p>
+  </div>
+
+  <!------------------ JAVA DIA 6  ---------------->
+
+  <script>
+    const dia6 = document.getElementById('dia-seis');
+    const cardColuna = document.getElementById('coluna-card');
+    let travado = false; // Variável para saber se o card foi clicado
+
+    // 1. Ao clicar: trava ou destrava o card
+    dia6.addEventListener('click', () => {
+      travado = !travado; // Inverte o valor (true/false)
+      if (travado) {
+        cardColuna.classList.add('card-visivel');
+      } else {
+        cardColuna.classList.remove('card-visivel');
+      }
+    });
+
+    // 2. Ao passar o mouse: mostra se não estiver travado
+    dia6.addEventListener('mouseenter', () => {
+      cardColuna.classList.add('card-visivel');
+    });
+
+    // 3. Ao tirar o mouse: esconde apenas se não tiver clicado antes
+    dia6.addEventListener('mouseleave', () => {
+      if (!travado) {
+        cardColuna.classList.remove('card-visivel');
+      }
+    });
+
+    <!------------------ JAVA DIA 1 ---------------->
+
+    const dia1 = document.getElementById('dia-um');
+    const cardColuna2 = document.getElementById('coluna-card2');
+    let travadoDia1 = false;
+
+    // Clique
+    dia1.addEventListener('click', () => {
+      travadoDia1 = !travadoDia1;
+
+      if (travadoDia1) {
+        cardColuna2.classList.add('card-visivel');
+      } else {
+        cardColuna2.classList.remove('card-visivel');
+      }
+    });
+
+    // Hover
+    dia1.addEventListener('mouseenter', () => {
+      cardColuna2.classList.add('card-visivel');
+    });
+
+    // Sair do hover
+    dia1.addEventListener('mouseleave', () => {
+      if (!travadoDia1) {
+        cardColuna2.classList.remove('card-visivel');
+      }
+    });
+
+  </script>
+
+
+
+</body>
+
+</html>
